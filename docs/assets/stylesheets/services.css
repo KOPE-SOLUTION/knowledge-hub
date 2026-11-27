@@ -1,0 +1,91 @@
+/* Field-data services: keep the existing KOPE theme and palette. */
+.kope-service-intro {
+  max-width: 52rem;
+  margin-bottom: 2.75rem;
+  padding: clamp(1.2rem, 3vw, 2.2rem);
+  border-left: 3px solid var(--kope-blue);
+  background: var(--kope-panel);
+}
+.md-typeset .kope-service-intro h1 {
+  margin: 0.6rem 0 1rem;
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+  line-height: 1.35;
+}
+.md-typeset .kope-service-kicker {
+  margin: 0;
+  color: var(--md-accent-fg-color);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.kope-service-number {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: var(--md-accent-fg-color);
+  font: 700 0.8rem var(--md-code-font-family);
+}
+.kope-service-benefits h3,
+.kope-service-benefits p {
+  max-width: 34rem;
+}
+.md-typeset ol.kope-service-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: service-step;
+}
+.md-typeset ol.kope-service-steps li {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--kope-line);
+  counter-increment: service-step;
+}
+.kope-service-steps li::before {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: var(--md-accent-fg-color);
+  content: "0" counter(service-step);
+  font-family: var(--md-code-font-family);
+}
+.kope-service-steps strong,
+.kope-service-steps span { display: block; }
+.kope-service-steps span { margin-top: 0.6rem; color: var(--kope-muted); }
+.kope-service-cta,
+.kope-service-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--kope-line);
+  border-radius: 0.85rem;
+  background: var(--kope-panel);
+}
+.kope-service-strip { margin: 0 0 4.5rem; }
+.kope-service-strip h2,
+.kope-service-cta h2 { margin: 0.4rem 0 0.7rem; }
+.kope-service-strip p,
+.kope-service-cta p { max-width: 48rem; margin-bottom: 0; }
+.kope-service-strip .kope-actions { display: flex; margin-top: 0; }
+.md-typeset .kope-service-note { color: var(--kope-muted); font-size: 0.75rem; }
+@media (max-width: 60rem) {
+  .kope-service-strip,
+  .kope-service-cta { grid-template-columns: 1fr; gap: 1rem; }
+  .kope-service-cta > a { justify-self: start; }
+}
+@media (max-width: 40rem) {
+  .md-typeset ol.kope-service-steps { grid-template-columns: 1fr; gap: 1rem; }
+  .kope-service-strip { margin-bottom: 2.5rem; }
+}
+
+.md-typeset .kope-service-intro .kope-button:not(.kope-button--primary) {
+  color: var(--md-default-fg-color);
+  border-color: var(--kope-line);
+}
+@media (max-width: 40rem) {
+  .kope-service-intro .kope-actions { display: grid; grid-template-columns: 1fr; }
+  .md-typeset .kope-service-intro .kope-button { width: 100%; justify-content: center; }
+}

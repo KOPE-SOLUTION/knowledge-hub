@@ -7,6 +7,14 @@ description: ช่องทางติดต่อและ Social media ข�
 
 ช่องทาง Email, Facebook, YouTube และ GitHub ด้านล่างได้รับการยืนยันจากเจ้าของแล้ว ส่วน LINE และ Marketplace ยังคงเป็น **editable placeholders** และต้องไม่ใส่ข้อมูลส่วนบุคคลจนกว่าเจ้าของจะอนุญาตให้เผยแพร่
 
+## ปรึกษางานพัฒนาระบบ {#consult}
+
+ต้องการรวบรวมข้อมูลหน้างาน ทำเว็บแสดงผล หรือเชื่อมข้อมูลเข้าระบบเดิม เริ่มคุยผ่าน [Email](mailto:kittisak.hanheam@gmail.com) หรือ [Facebook ของ KOPE SOLUTION](https://www.facebook.com/people/KOPE-Solution/61558114805915/) ได้เลย
+
+เล่าสั้น ๆ 3 เรื่องก็พอ: **งานที่ทำอยู่ · เครื่องมือหรือแหล่งข้อมูลที่มี · ผลลัพธ์ที่อยากได้** ถ้ามีตัวอย่างไฟล์หรือรายงานเดิมที่แชร์ได้ จะช่วยให้ประเมินขอบเขตได้ตรงขึ้น
+
+[ดูรายละเอียดบริการพัฒนาระบบข้อมูลหน้างาน](../services/index.md)
+
 <div class="card-grid card-grid--two">
   <div class="kope-card" id="email"><h3>Email</h3><p><a href="mailto:kittisak.hanheam@gmail.com">kittisak.hanheam@gmail.com</a></p></div>
   <div class="kope-card" id="github"><h3>GitHub</h3><p><a href="https://github.com/KOPE-SOLUTION">github.com/KOPE-SOLUTION ↗</a></p><p><a href="https://github.com/KOPE-SOLUTION/knowledge-hub">Repository ของเว็บไซต์ ↗</a></p></div>
@@ -15,7 +23,7 @@ description: ช่องทางติดต่อและ Social media ข�
   <div class="kope-card" id="line"><h3>LINE · ช่องทางสอบถามสินค้าเฟสแรก</h3><p><strong>[PLACEHOLDER — LINE Official Account URL, ID และ QR code]</strong></p><p>เมื่อเปิดใช้งาน ปุ่มสอบถามและแจ้งความประสงค์สั่งซื้อสินค้าจะเชื่อมมาที่ช่องทางนี้</p></div>
   <div class="kope-card" id="shopee"><h3>Shopee / Marketplace · เฟสอนาคต</h3><p>[PLACEHOLDER — external marketplace shop URL]</p></div>
   <div class="kope-card" id="website"><h3>Website</h3><p><a href="https://kope-solution.github.io/knowledge-hub/">https://kope-solution.github.io/knowledge-hub/ ↗</a></p></div>
-  <div class="kope-card" id="business"><h3>Business inquiry</h3><p>[PLACEHOLDER — ช่องทางติดต่อด้านงานที่เจ้าของอนุญาต]</p></div>
+  <div class="kope-card" id="business"><h3>ปรึกษางานพัฒนาระบบ</h3><p><a href="mailto:kittisak.hanheam@gmail.com">ติดต่อทาง Email</a> หรือ <a href="https://www.facebook.com/people/KOPE-Solution/61558114805915/">Facebook</a> พร้อมโจทย์งานและตัวอย่างผลลัพธ์ที่ต้องการ</p></div>
 </div>
 
 ## แนวทาง LINE สำหรับเฟสแรก

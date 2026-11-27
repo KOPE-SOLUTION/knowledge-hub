@@ -1,6 +1,6 @@
 ---
 title: Home
-description: KOPE SOLUTION — Engineering Knowledge Hub สำหรับความรู้ การทดลอง โครงการ และทรัพยากรด้านเทคโนโลยี
+description: KOPE SOLUTION — ความรู้และบริการพัฒนาระบบข้อมูลหน้างาน แอป เว็บแสดงผล และการเชื่อมต่อระบบตามโจทย์ของคุณ
 hide:
   - toc
 ---
@@ -20,6 +20,7 @@ hide:
     <div class="kope-actions">
       <a class="kope-button kope-button--primary" href="knowledge/">Knowledge Hub</a>
       <a class="kope-button" href="youtube/">YouTube</a>
+      <a class="kope-button" href="services/">บริการพัฒนาระบบ</a>
       <a class="kope-button" href="portfolio/">Portfolio</a>
       <a class="kope-button" href="products/">Products</a>
       <a class="kope-button" href="https://github.com/KOPE-SOLUTION/knowledge-hub">GitHub ↗</a>
@@ -31,6 +32,15 @@ hide:
     </div>
     <p class="kope-hero__brand-note"><span>FIELD NOTE 001</span> เรียนรู้จากระบบจริง แล้วส่งต่อให้ผู้อื่นนำไปต่อยอดได้</p>
   </div>
+</section>
+
+<section class="kope-service-strip" aria-labelledby="home-services">
+  <div>
+    <p class="kope-service-kicker">SERVICES / FIELD DATA</p>
+    <h2 id="home-services">ข้อมูลจากหน้างาน พร้อมใช้ต่อในระบบของคุณ</h2>
+    <p>รับพัฒนาระบบรวบรวมข้อมูลจากเครื่องมือและเซ็นเซอร์ จัดเก็บตามงานและจุดตรวจ พร้อมเว็บดูย้อนหลัง รายงาน และการส่งต่อข้อมูลให้ทีมของคุณ ออกแบบได้ทั้งงานโรงงาน ฟาร์ม พลังงาน และสำรวจ</p>
+  </div>
+  <div class="kope-actions"><a class="kope-button kope-button--primary" href="services/">ดูบริการและปรึกษางาน →</a></div>
 </section>
 
 <section class="kope-home-section kope-intent-grid">

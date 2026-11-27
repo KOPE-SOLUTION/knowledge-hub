@@ -83,6 +83,7 @@ markdown_extensions:
 
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/services.css
 
 extra_javascript:
   - assets/javascripts/site.js
@@ -109,6 +110,7 @@ copyright: Copyright &copy; 2026 KOPE SOLUTION · CONTRIBUTE — สร้าง
 
 nav:
   - Home: index.md
+  - บริการ: services/index.md
   - About: about/index.md
   - Knowledge Hub:
       - ภาพรวม: knowledge/index.md
