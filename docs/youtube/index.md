@@ -16,6 +16,7 @@ og_type: website
       <a class="youtube-action" href="#playlists">เลือก Playlist</a>
       <a class="youtube-action" href="../math/triangle/">ทดลองเลื่อนยอดสามเหลี่ยมจากคลิปสั้น</a>
       <a class="youtube-action" href="../math/parallelogram/">ทดลองเลื่อนชิ้นสีส้มจากคลิปสี่เหลี่ยมด้านขนาน</a>
+      <a class="youtube-action" href="../math/trapezoid/">EP03 หมุนชิ้นสีส้มในสี่เหลี่ยมคางหมู</a>
     </div>
     <dl class="youtube-hero__facts">
       <div><dt>รูปแบบ</dt><dd>Series + Project</dd></div>

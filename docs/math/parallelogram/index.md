@@ -40,3 +40,5 @@ hide:
 </div>
 <script src="geometry.js" defer></script>
 <script src="lab.js" defer></script>
+
+**บทถัดไป** · [EP03 หมุนชิ้นสีส้มเพื่อหาพื้นที่สี่เหลี่ยมคางหมู](../trapezoid/index.md)
