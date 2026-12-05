@@ -1,0 +1,17 @@
+#speed-lab { max-width: 40rem; }
+#speed-lab svg { display: block; width: 100%; height: auto; border: 1px solid #bdcec2; border-radius: 14px; font-family: inherit; }
+.speed-controls { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 0 1em; margin: 1em 0 .75em; align-items: center; }
+.speed-controls label { display: flex; align-items: baseline; justify-content: space-between; font-weight: 650; }
+.speed-controls output { font-variant-numeric: tabular-nums; }
+.speed-controls input { grid-column: 1; width: 100%; height: 44px; margin: 0; cursor: pointer; accent-color: #187568; }
+.speed-buttons { grid-column: 2; grid-row: 1 / 3; display: flex; flex-wrap: wrap; gap: .5em; }
+.speed-buttons button { min-height: 44px; min-width: 5.5em; padding: .4em .85em; border: 1px solid #74998a; border-radius: 8px; font: inherit; cursor: pointer; }
+#speed-play { background: #165e55; color: white; }
+#speed-reset { background: transparent; color: inherit; }
+.speed-controls :focus-visible { outline: 3px solid #bf7034; outline-offset: 2px; }
+.speed-result { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25em .8em; padding: .7em 1em; color: #193c39; background: #e1ede3; border-radius: 10px; }
+.speed-result strong { font-size: 1.2em; font-variant-numeric: tabular-nums; }
+@media (max-width: 40em) {
+  .speed-controls { display: flex; flex-direction: column; align-items: stretch; }
+  .speed-buttons { margin: .2em 0; }
+}
