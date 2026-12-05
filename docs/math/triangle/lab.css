@@ -1,0 +1,41 @@
+.md-typeset:has(.triangle-lab) > h1 { margin-bottom: .75rem; }
+.triangle-lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(14rem, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.triangle-lab .lab-workspace { min-width: 0; }
+.triangle-lab .lab-board {
+  border: 1px solid #bdc8bf;
+  border-radius: .65rem;
+  overflow: hidden;
+  background: #fffcf3;
+  color: #17333e;
+}
+.triangle-lab canvas { display: block; width: 100%; height: auto; touch-action: pan-y pinch-zoom; }
+.triangle-lab .lab-drawing { position: relative; }
+.triangle-lab #apex-grip { position: absolute; width: 48px; height: 48px; transform: translate(-50%, -50%); touch-action: none; cursor: grab; }
+.triangle-lab #apex-grip:active { cursor: grabbing; }
+.triangle-lab #board-note { border-top: 1px solid #ccd5c9; margin: 0; padding: .5rem .75rem; min-height: 2.3rem; }
+.triangle-lab #board-note strong { display: inline-block; margin-right: .14em; color: #106861; }
+.triangle-lab label { display: block; font-weight: 650; margin-top: .7rem; }
+.triangle-lab output { font-weight: normal; white-space: nowrap; }
+.triangle-lab input[type=range] { display: block; width: 100%; height: 44px; margin: 0; accent-color: #18847b; }
+.triangle-lab .lab-actions { display: flex; flex-wrap: wrap; gap: .45rem; }
+.triangle-lab button { min-height: 44px; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .45rem; padding: .35rem .8rem; color: var(--md-default-fg-color); cursor: pointer; touch-action: manipulation; }
+.triangle-lab #join { color: #fff; background: #146b67; border-color: #146b67; }
+.triangle-lab :is(input,button,audio):focus-visible { outline: 3px solid #e58d42; outline-offset: 2px; }
+.triangle-lab .lab-player label { margin: 1rem 0 .3rem; }
+.triangle-lab #lesson-audio { display: block; width: 100%; height: 42px; }
+.triangle-lab .lab-formula { min-width: 0; border-radius: .65rem; padding: 1rem; color: #fffaf1; background: #17333e; }
+.triangle-lab .lab-formula h2 { font-size: 1.08rem; margin: 0; color: inherit; }
+.triangle-lab #formula { display: grid; justify-items: start; gap: .35em; font-size: clamp(27px,2.5vw,36px); color: #a5ebe0; padding: .4em 0; }
+.triangle-lab math { math-style: normal; font-family: "Cambria Math", math; }
+.triangle-lab #worked { font-size: .78em; transform-origin: left center; }
+.triangle-lab [hidden] { display: none; }
+.triangle-lab #detail { margin: .3rem 0 .9rem; }
+.triangle-lab dl { display: grid; grid-template-columns: auto 1fr; gap: .22rem .55rem; padding-top: .75rem; margin: 0; border-top: 1px solid #516970; }
+.triangle-lab dt, .triangle-lab dd { margin: 0; }
+.triangle-lab dt { color: #a5ebe0; }
+@media(max-width: 68rem) { .triangle-lab { grid-template-columns: 1fr; } }

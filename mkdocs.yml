@@ -114,6 +114,8 @@ nav:
   - About: about/index.md
   - Knowledge Hub:
       - ภาพรวม: knowledge/index.md
+      - คณิตศาสตร์เชิงภาพ:
+          - พื้นที่สามเหลี่ยม: math/triangle/index.md
       - Embedded Systems:
           - ภาพรวม: knowledge/embedded/index.md
           - Arduino Uno Embedded Roadmap:
