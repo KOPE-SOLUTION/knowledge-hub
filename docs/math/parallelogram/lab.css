@@ -1,0 +1,19 @@
+.pg-lab { max-width: 42rem; color: inherit; }
+.pg-lab .pg-invite { margin: .5em 0 1em; }
+.pg-lab svg { display: block; width: 100%; height: auto; border: 1px solid #c9d3c7; border-radius: 14px; font-family: inherit; touch-action: pan-y pinch-zoom; }
+.pg-lab #pg-piece { touch-action: none; cursor: grab; }
+.pg-lab #pg-piece:active { cursor: grabbing; }
+.pg-lab #pg-measures, .pg-lab #pg-cells { pointer-events: none; }
+.pg-controls { margin-top: 1em; display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; column-gap: 1.5em; }
+.pg-controls label { font-weight: 650; }
+.pg-controls output { padding-inline-start: .4em; font-variant-numeric: tabular-nums; }
+.pg-controls input { width: 100%; min-width: 0; height: 44px; grid-column: 1; accent-color: #166c63; cursor: pointer; }
+.pg-controls button { grid-column: 2; grid-row: 1 / 3; min-height: 44px; padding: .55em 1em; border: 0; border-radius: 8px; background: #145e56; color: white; font: inherit; cursor: pointer; }
+.pg-controls :focus-visible { outline: 3px solid #c46d2e; outline-offset: 3px; }
+.pg-status { min-height: 1.5em; }
+.pg-formula { display: flex; align-items: baseline; flex-wrap: wrap; gap: .15em 1.1em; padding: .7em 1em; background: #e3ede3; color: #173740; border-radius: 10px; }
+.pg-formula strong { font-size: 1.35em; }
+@media (max-width: 36em) {
+  .pg-controls { display: flex; flex-direction: column; align-items: stretch; }
+  .pg-controls button { margin-top: .25em; }
+}

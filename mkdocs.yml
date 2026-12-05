@@ -116,6 +116,7 @@ nav:
       - ภาพรวม: knowledge/index.md
       - คณิตศาสตร์เชิงภาพ:
           - พื้นที่สามเหลี่ยม: math/triangle/index.md
+          - พื้นที่สี่เหลี่ยมด้านขนาน: math/parallelogram/index.md
       - Embedded Systems:
           - ภาพรวม: knowledge/embedded/index.md
           - Arduino Uno Embedded Roadmap:

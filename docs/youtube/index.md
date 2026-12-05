@@ -15,6 +15,7 @@ og_type: website
       <a class="youtube-action youtube-action--primary" href="https://www.youtube.com/@KOPESOLUTION?sub_confirmation=1">ติดตามช่อง YouTube ↗</a>
       <a class="youtube-action" href="#playlists">เลือก Playlist</a>
       <a class="youtube-action" href="../math/triangle/">ทดลองเลื่อนยอดสามเหลี่ยมจากคลิปสั้น</a>
+      <a class="youtube-action" href="../math/parallelogram/">ทดลองเลื่อนชิ้นสีส้มจากคลิปสี่เหลี่ยมด้านขนาน</a>
     </div>
     <dl class="youtube-hero__facts">
       <div><dt>รูปแบบ</dt><dd>Series + Project</dd></div>

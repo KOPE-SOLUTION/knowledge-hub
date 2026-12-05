@@ -35,3 +35,5 @@ hide:
   </aside>
 </div>
 <script src="lab.js" defer></script>
+
+**บทถัดไป** · [ลองเลื่อนชิ้นสีส้มเพื่อหาพื้นที่สี่เหลี่ยมด้านขนาน](../parallelogram/index.md)

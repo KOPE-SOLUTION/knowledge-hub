@@ -8,7 +8,7 @@ description: แผนที่องค์ความรู้ด้าน Emb
 ศูนย์กลางเนื้อหาเชิงเทคนิคที่ออกแบบให้ขยายจากพื้นฐานไปสู่การออกแบบระบบ การทดลอง และการตรวจสอบผล แต่ละหน้าที่ยังไม่สมบูรณ์จะแสดงสถานะ **กำลังจัดทำ** พร้อม outline เพื่อให้เห็นทิศทางก่อนเผยแพร่เนื้อหาจริง
 
 <div class="card-grid">
-  <div class="kope-card"><h3><a href="../math/triangle/">คณิตศาสตร์เชิงภาพ</a></h3><p>ลองเลื่อนยอดสามเหลี่ยมและหมุนอีกชิ้นมาประกบ เพื่อหาที่มาของสูตรพื้นที่</p></div>
+  <div class="kope-card"><h3>คณิตศาสตร์เชิงภาพ</h3><p><a href="../math/triangle/">1. เลื่อนยอดสามเหลี่ยม</a><br><a href="../math/parallelogram/">2. เลื่อนชิ้นสีส้มในสี่เหลี่ยมด้านขนาน</a></p></div>
   <div class="kope-card"><h3><a href="embedded/">Embedded Systems</a></h3><p>เส้นทางไมโครคอนโทรลเลอร์ firmware และ hardware interface</p></div>
   <div class="kope-card"><h3><a href="protocols/">Communication Protocols</a></h3><p>การสื่อสารระดับบอร์ด เครือข่าย และระบบอุตสาหกรรม</p></div>
   <div class="kope-card"><h3><a href="industrial-iot/">Industrial and IoT</a></h3><p>Node, gateway, broker, edge, monitoring และ remote access</p></div>
