@@ -119,6 +119,7 @@ nav:
           - พื้นที่สี่เหลี่ยมด้านขนาน: math/parallelogram/index.md
           - พื้นที่สี่เหลี่ยมคางหมู: math/trapezoid/index.md
           - ระยะทางจากพื้นที่ใต้กราฟ: math/speed-area/index.md
+          - รถเร่งจากหยุดนิ่ง: math/accelerating-car/index.md
       - Embedded Systems:
           - ภาพรวม: knowledge/embedded/index.md
           - Arduino Uno Embedded Roadmap:

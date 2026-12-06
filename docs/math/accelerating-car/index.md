@@ -1,0 +1,60 @@
+---
+title: รถออกตัวจากหยุดนิ่ง 4 วินาที ไปได้กี่เมตร?
+description: เลื่อนเวลา ดูรถเร่งจาก 0 ถึง 6 เมตรต่อวินาที แล้วใช้พื้นที่รูปสามเหลี่ยมใต้กราฟหาระยะทางใน KOPE Formula EP05
+social_image: math/accelerating-car/preview.png
+social_image_alt: รถสีส้มออกตัวจากหยุดนิ่ง และกราฟอัตราเร็วที่มีพื้นที่สีเขียวเป็นรูปสามเหลี่ยม
+hide:
+  - toc
+---
+
+# รถออกตัวจากหยุดนิ่ง 4 วินาที ไปได้กี่เมตร?
+
+<div id="speed-lab">
+  <link rel="stylesheet" href="../speed-area/lab.css">
+  <p>รถคันนี้เริ่มจากหยุดนิ่งแล้วเร่งอย่างสม่ำเสมอ จนครบ <strong>4 วินาที</strong> จึงวิ่งด้วยอัตราเร็ว <strong>6 เมตรต่อวินาที</strong> ลองทายระยะทางก่อน แล้วเลื่อนเวลาดูว่าพื้นที่สีเขียวโตขึ้นอย่างไร</p>
+  <svg viewBox="0 0 600 407" role="img" aria-labelledby="speed-title speed-desc">
+    <title id="speed-title">รถและกราฟอัตราเร็ว–เวลา</title>
+    <desc id="speed-desc">ด้านบนเป็นรถบนถนน ด้านล่างเป็นกราฟอัตราเร็วที่เอียงขึ้นจากศูนย์ถึง 6 เมตรต่อวินาที พื้นที่สีเขียวใต้กราฟแสดงระยะทางที่รถวิ่งไปแล้ว</desc>
+    <rect width="600" height="407" fill="#fcfaf2"/>
+    <g fill="#234449" font-size="24" font-weight="600"><text x="22" y="37">เส้นทางรถ</text><text id="speed-velocity" x="555" y="37" text-anchor="end">0 ม./วินาที</text><text x="22" y="185">อัตราเร็ว (เมตร/วินาที)</text></g>
+    <g stroke="#697e71" fill="none"><path d="M22 105H572" stroke-width="3"/><path d="M114 105v7m100 -7v7m100 -7v7m100 -7v7m100 -7v7" stroke-width="2"/></g>
+    <g font-size="22" text-anchor="middle" fill="#354f51"><text x="114" y="139">0 ม.</text><text x="214" y="139">3 ม.</text><text x="314" y="139">6 ม.</text><text x="414" y="139">9 ม.</text><text id="speed-goal" x="514" y="139">? ม.</text></g>
+    <g id="speed-car">
+      <path d="M26 91q0-8 5-13l11-15q3-5 12-5h17q6 0 12 6l14 13 10 3q7 2 7 11v3H26Z" fill="#edad71" stroke="#694331" stroke-width="2.5"/>
+      <path d="M39 77l9-13h14v13zm28-13h6l14 13H67Z" fill="#365b61"/>
+      <path d="M34 83h56" stroke="#f9d3a3" stroke-width="2"/>
+      <g fill="#233b3e"><circle cx="44" cy="95" r="9"/><circle cx="95" cy="95" r="9"/></g>
+      <g fill="#bec8bd"><circle cx="44" cy="95" r="4"/><circle cx="95" cy="95" r="4"/></g>
+      <path d="M109 103h10l-5 5Z" fill="#ab5029"/>
+    </g>
+    <path d="M20 152H580" stroke="#ced9cc"/>
+    <polygon id="speed-area" points="114,334 114,334 114,334" fill="#80bfa8"/>
+    <path d="M214 211v123m100-123v123m100-123v123m100-123v123" stroke="#c9d5cb" stroke-width="1.7" fill="none"/>
+    <path d="M114 204v130h418 M109 218h5 M109 257h5 M109 295h5" fill="none" stroke="#294b4d" stroke-width="2.8"/>
+    <path d="m110 210 4-9 4 9m407 120 9 4-9 4" fill="none" stroke="#294b4d" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M114 334 514 218" stroke="#1c7364" stroke-width="4.8"/>
+    <line id="speed-cursor" x1="114" x2="114" y1="334" y2="334" stroke="#97502e" stroke-width="2.5"/>
+    <circle id="speed-dot" cx="114" cy="334" r="5.5" fill="#fffaf1" stroke="#1c7364" stroke-width="3"/>
+    <g fill="#294b4d" font-size="23" text-anchor="end"><text x="102" y="225">6</text><text x="102" y="264">4</text><text x="102" y="302">2</text></g>
+    <g fill="#294b4d" font-size="23" text-anchor="middle"><text x="114" y="363">0</text><text x="214" y="363">1</text><text x="314" y="363">2</text><text x="414" y="363">3</text><text x="514" y="363">4</text></g>
+    <text x="533" y="393" font-size="23" text-anchor="end" fill="#294b4d">เวลา (วินาที)</text>
+  </svg>
+  <div class="speed-controls">
+    <label for="speed-time">เลื่อนเวลา <output id="speed-read" aria-live="off" for="speed-time">0 วินาที</output></label>
+    <input type="range" id="speed-time" min="0" max="4" step="0.1" value="0">
+    <div class="speed-buttons"><button id="speed-play" type="button">ดูรถวิ่ง</button><button id="speed-reset" type="button">เริ่มที่ศูนย์</button></div>
+  </div>
+  <div class="speed-result"><span>ระยะทาง = ฐาน × สูง ÷ 2</span><strong id="speed-distance">0 × 0 ÷ 2 = 0 เมตร</strong></div>
+  <noscript>เปิด JavaScript เพื่อเลื่อนเวลา หรืออ่านวิธีคำนวณได้ด้านล่าง</noscript>
+</div>
+<script src="../speed-area/lab.js" defer></script>
+
+## ผ่านไปครึ่งเวลา รถถึงครึ่งทางหรือยัง?
+
+ลองหยุดที่ **2 วินาที** หน้ารถอยู่ที่หลัก **3 เมตร** พอดี ดูที่กราฟครับ สามเหลี่ยมตอนนี้มีฐาน 2 วินาที และสูง 3 เมตรต่อวินาที พื้นที่จึงเท่ากับ 2 × 3 ÷ 2 = 3 เมตร ลองเลื่อนต่ออีก 2 วินาที แล้วเทียบว่าครึ่งหลังรถวิ่งได้ไกลกว่าครึ่งแรกแค่ไหน
+
+<details><summary>ดูเฉลยเมื่อครบ 4 วินาที</summary>
+<p>ฐานยาว 4 วินาที สูง 6 เมตรต่อวินาที พื้นที่สามเหลี่ยมเท่ากับ <strong>4 × 6 ÷ 2 = 12 เมตร</strong> ครึ่งแรกรถวิ่งได้ 3 เมตร ส่วนครึ่งหลังวิ่งได้อีก 9 เมตร เพราะช่วงหลังรถเคลื่อนที่เร็วขึ้น</p>
+</details>
+
+[ย้อนดู EP04 · รถวิ่งด้วยอัตราเร็วคงที่](../speed-area/index.md)
