@@ -122,6 +122,7 @@ nav:
           - รถเร่งจากหยุดนิ่ง: math/accelerating-car/index.md
           - รถเร่งต่อกับพื้นที่สี่เหลี่ยมคางหมู: math/trapezoid-motion/index.md
           - รถเร่งกับรถช้าลง: math/slowing-car/index.md
+          - รถวิ่งสามช่วงใน 7 วินาที: math/three-stage-motion/index.md
       - Embedded Systems:
           - ภาพรวม: knowledge/embedded/index.md
           - Arduino Uno Embedded Roadmap:

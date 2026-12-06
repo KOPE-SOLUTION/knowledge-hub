@@ -1,0 +1,35 @@
+#trip-lab { max-width: 34rem; margin: 1.1rem 0; }
+#trip-lab [hidden] { display: none; }
+#trip-lab .trip-panel { border: 1px solid #c4d2c6; border-radius: .65rem; padding: .7rem .85rem .3rem; background: #fffdf6; color: #183e3c; }
+#trip-lab .trip-readings, #trip-lab .trip-control { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .2em .6em; }
+#trip-lab .trip-readings strong { color: #156455; }
+#trip-lab .trip-readings span { font-size: .89em; }
+#trip-lab .trip-readings b, #trip-clock, #trip-progress { font-variant-numeric: tabular-nums; }
+#trip-plot { display: block; width: 100%; height: auto; }
+#trip-plot text { font-family: inherit; fill: #294b46; }
+#trip-plot .road-ticks { font-size: 13px; }
+#trip-plot .axis-name, #trip-plot .ticks { font-size: 15px; }
+#trip-plot .axis-name { font-weight: 650; }
+#trip-plot .grid, #trip-plot .outline, #trip-plot .trace, #trip-plot .axis, #trip-plot .guide, #trip-plot .cuts { fill: none; }
+#trip-plot .grid { stroke: #dce3d9; }
+#trip-plot .axis { stroke: #37544e; stroke-width: 1.7; }
+#trip-plot .outline { stroke: #74887f; stroke-dasharray: 5 4; stroke-width: 1.8; }
+#trip-plot .trace { stroke: #15695f; stroke-width: 2.8; stroke-linejoin: round; }
+#trip-plot .guide { stroke: #99522d; stroke-width: 1.4; }
+#trip-plot .cuts { stroke: #536b60; stroke-dasharray: 4 3; }
+#trip-lab label { font-weight: 650; }
+#trip-time { display: block; width: 100%; min-height: 44px; margin: 0; accent-color: #17695d; cursor: pointer; }
+#trip-lab :is(input,button):focus-visible { outline: 3px solid #bf802f; outline-offset: 3px; }
+#trip-quiz { margin: 1em 0 .4em; }
+#trip-lab .trip-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5em; margin-top: .5em; }
+#trip-guess { width: 12em; max-width: 75%; min-height: 44px; padding: .35em .65em; border-radius: .35em; border: 1px solid #81998e; font: inherit; background: #fffdf6; color: #173b36; }
+#trip-quiz button { min-height: 44px; padding: .4em .95em; background: #176354; color: white; border-radius: .45em; font: inherit; font-weight: 620; cursor: pointer; }
+#trip-quiz button:hover { background: #114e42; }
+#trip-feedback:empty { margin: 0; }
+#trip-solution h2 { margin-top: 1em; }
+#trip-lab .trip-parts { padding: 0; margin: .65em 0; }
+#trip-lab .trip-parts li { list-style: none; margin: .4em 0; display: grid; gap: .15em; padding: .5em .8em; border-radius: .35em; border-inline-start: .35em solid #68a68a; background: #e7f2e9; color: #22483c; }
+#trip-lab .trip-parts li:nth-child(2) { background: #fbefdf; border-color: #d49753; color: #663e1e; }
+#trip-lab .trip-parts li:nth-child(3) { background: #f2ecf6; border-color: #a384b7; color: #523768; }
+#trip-lab .trip-total { font-size: 1.12em; }
+#trip-lab .trip-progress { margin: 0 0 .45em; font-size: .9em; }

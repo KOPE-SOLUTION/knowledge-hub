@@ -68,3 +68,5 @@ hide:
 </details>
 
 [ย้อนดู EP06 · รถวิ่งอยู่แล้วเร่งต่อ](../trapezoid-motion/index.md)
+
+[ต่อไป EP08 · รถเร่ง วิ่งคงที่ แล้วชะลอจนหยุด ลองทายระยะทางรวม](../three-stage-motion/index.md)
