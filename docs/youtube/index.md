@@ -19,6 +19,7 @@ og_type: website
       <a class="youtube-action" href="../math/trapezoid/">EP03 หมุนชิ้นสีส้มในสี่เหลี่ยมคางหมู</a>
       <a class="youtube-action" href="../math/speed-area/">EP04 เลื่อนเวลาเพื่อหาระยะทางจากกราฟ</a>
       <a class="youtube-action" href="../math/accelerating-car/">EP05 รถเร่งจากหยุดนิ่งกับพื้นที่สามเหลี่ยม</a>
+      <a class="youtube-action" href="../math/trapezoid-motion/">EP06 รถเร่งต่อกับพื้นที่สี่เหลี่ยมคางหมู</a>
     </div>
     <dl class="youtube-hero__facts">
       <div><dt>รูปแบบ</dt><dd>Series + Project</dd></div>
