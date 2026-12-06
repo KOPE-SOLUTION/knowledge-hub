@@ -1,0 +1,21 @@
+#reverse-lab { max-width: 40rem; margin: 1em 0; }
+#reverse-lab .lab-control { padding: .6em 0; }
+#reverse-lab label { display: flex; align-items: baseline; justify-content: space-between; gap: .5em; font-weight: 650; }
+#reverse-lab output { white-space: nowrap; font-variant-numeric: tabular-nums; }
+#reverse-lab input { display: block; width: 100%; min-height: 44px; margin: 0; cursor: pointer; accent-color: #17695d; }
+#reverse-lab input:focus-visible { outline: 3px solid #af651d; outline-offset: 2px; }
+#reverse-lab .flip-control input { accent-color: #75508c; }
+#reverse-lab .readings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55em; margin: .2em 0 .55em; }
+#reverse-lab .readings > div { padding: .55em .7em; border-radius: .55em; display: grid; }
+#reverse-lab .up { background: #ede5f1; color: #583669; }
+#reverse-lab .down { background: #e0ede4; color: #205a4a; }
+#reverse-lab .readings span { font-size: .85em; }
+#reverse-lab .readings strong { font-size: 1.25em; font-variant-numeric: tabular-nums; }
+#compare-plot { display: block; width: 100%; height: auto; border: 1px solid #c6d2c8; border-radius: 12px; touch-action: pan-y pinch-zoom; cursor: ew-resize; user-select: none; }
+#compare-plot text { font-family: inherit; }
+#compare-plot .plot-name { font-weight: 700; font-size: 28px; }
+#compare-plot .unit, #compare-plot .ticks { fill: #344e4c; font-size: 21px; }
+#compare-plot .grid { fill: none; stroke: #d7ded5; stroke-width: 1.5; }
+#compare-plot .axis { fill: none; stroke: #3c5c57; stroke-width: 2.5; }
+#reverse-lab small { display: block; line-height: 1.5; }
+#compare-status { margin: .35em 0 0; padding: .75em .9em; border-inline-start: 4px solid #2b7062; border-radius: 4px; background: #edf2e9; color: #24483e; }
