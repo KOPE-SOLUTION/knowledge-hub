@@ -66,3 +66,5 @@ hide:
 <script src="lab.js" defer></script>
 
 [ย้อนดู EP07 · เทียบรถเร่งกับรถช้าลง แล้วพลิกกราฟซ้อนกัน](../slowing-car/index.md)
+
+[ต่อไป EP09 · เลื่อนจุด A และ B แล้วหาความเร็วจากกราฟตำแหน่ง–เวลา](../position-slope/index.md)

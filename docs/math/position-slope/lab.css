@@ -1,0 +1,52 @@
+#slope-lab {
+  --ink:#203e3d; --muted:#50645f; --a:#146755; --b:#754779; --accent:#9b5526;
+  --paper:#fffdf7; --wash:#eff5ef; --edge:#c8d7cc; --grid:#dce5db; --curve:#81998c; --fill:#f6e8d2;
+  color:var(--ink); max-width:41rem; margin:1.1rem 0 1.5rem;
+}
+[data-md-color-scheme="slate"] #slope-lab {
+  --ink:#e6f1ed; --muted:#c1cec8; --a:#89dbc3; --b:#d9a9dc; --accent:#efb786;
+  --paper:#202e2c; --wash:#273936; --edge:#526b63; --grid:#3b514b; --curve:#8ba399; --fill:#43382d;
+}
+#slope-lab [hidden] { display:none !important }
+#slope-lab .sl-panel, #slope-lab .sl-quiz, #sl-solution { background:var(--paper); border:1px solid var(--edge); border-radius:.75rem; padding:clamp(.65rem,2.5vw,1.15rem) }
+.sl-heading,.sl-heading span,.sl-row,.sl-buttons,.sl-answer-row { display:flex; align-items:center }
+.sl-heading { justify-content:space-between; gap:.4rem; flex-wrap:wrap }
+.sl-heading span { color:var(--muted); font-size:.69rem }
+#sl-plot { display:block; width:100%; max-height:20rem; margin:.35rem auto 0; user-select:none; touch-action:none }
+#sl-plot path { fill:none; stroke-linecap:round; stroke-linejoin:round }
+#sl-plot .sl-grid { stroke:var(--grid); stroke-width:1 }
+#sl-plot .sl-axis { stroke:var(--ink); stroke-width:1.5 }
+#sl-plot .sl-trip { stroke:var(--curve); stroke-width:3 }
+#sl-plot .sl-interval { stroke:var(--a); stroke-width:3.6 }
+#sl-plot .sl-triangle { fill:var(--fill); stroke:var(--accent); stroke-dasharray:4 4 }
+#sl-plot .sl-chord { stroke:var(--accent); stroke-width:2.3; stroke-dasharray:6 5 }
+#sl-plot text { font-family:inherit; fill:var(--ink) }
+#sl-plot .sl-axis-label { font-size:13px; font-weight:650 }
+#sl-plot .sl-ticks { font-size:13px }
+.sl-a { --point:var(--a) } .sl-b { --point:var(--b) }
+.sl-handle { touch-action:none; cursor:grab }
+.sl-handle:active { cursor:grabbing }
+.sl-hit { fill:transparent; pointer-events:all }
+#sl-plot .sl-stem { stroke:var(--point); stroke-width:1.8 }
+.sl-marker,.sl-dot { fill:var(--point); stroke:var(--paper); stroke-width:1.6 }
+#sl-plot .sl-letter { fill:var(--paper); text-anchor:middle; font-size:14px; font-weight:750 }
+#slope-lab .sl-hint { color:var(--muted); font-size:.8rem; line-height:1.5; margin:.35rem 0 .55rem }
+.sl-row { display:grid; grid-template-columns:1fr auto; gap:.05rem .35rem; padding-top:.45rem; border-top:1px solid var(--edge) }
+.sl-row label { display:flex; align-items:center; gap:.35rem; font-weight:650 }
+.sl-badge { color:var(--paper); background:var(--point); min-width:1.35rem; text-align:center; border-radius:.35rem }
+.sl-row output { color:var(--point); font-weight:650; font-variant-numeric:tabular-nums }
+.sl-row input[type=range] { grid-column:1/-1; width:100%; height:44px; margin:0; accent-color:var(--point); cursor:pointer }
+#slope-lab .sl-quiz { margin-top:.7rem; background:var(--wash) }
+.sl-quiz label { font-size:1rem; font-weight:700 }
+.sl-buttons,.sl-answer-row { flex-wrap:wrap; gap:.55rem; margin-top:.55rem }
+#sl-guess { color:var(--ink); background:var(--paper); border:1px solid var(--edge); border-radius:.4rem; padding:.4rem .65rem; max-width:100%; width:9rem; min-height:44px; font-size: max(16px,.85rem) }
+#slope-lab button { border:1px solid var(--a); border-radius:.45rem; font:inherit; font-weight:650; min-height:44px; padding:.35rem .75rem; cursor:pointer }
+#sl-reveal { color:var(--paper); background:var(--a) }
+#sl-reset { color:var(--a); background:var(--paper) }
+#slope-lab :focus-visible { outline:3px solid var(--accent); outline-offset:2px }
+#sl-feedback { margin:.55rem 0; font-weight:650 } #sl-feedback:empty { margin:0 }
+#sl-solution { margin-top:.6rem }
+#sl-solution h2 { margin:.15rem 0 .55rem; font-size:1.1rem }
+#sl-solution p { margin:.32rem 0 }
+#sl-result { font-weight:750; color:var(--a) }
+@media(max-width:420px){.sl-row { font-size:.78rem } .sl-heading strong { font-size:.91rem }}

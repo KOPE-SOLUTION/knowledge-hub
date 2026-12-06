@@ -123,6 +123,7 @@ nav:
           - รถเร่งต่อกับพื้นที่สี่เหลี่ยมคางหมู: math/trapezoid-motion/index.md
           - รถเร่งกับรถช้าลง: math/slowing-car/index.md
           - รถวิ่งสามช่วงใน 7 วินาที: math/three-stage-motion/index.md
+          - กราฟตำแหน่ง–เวลาบอกความเร็วอย่างไร: math/position-slope/index.md
       - ห้องทดลองวงจร:
           - EP01 ตัวต้านทาน: electronics/resistor/index.md
       - Embedded Systems:
