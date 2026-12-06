@@ -1,0 +1,44 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ตัวต้านทานคุมกระแสอย่างไร · KOPE SOLUTION</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3e9;color:#18383b;font:17px/1.4 Tahoma,'Leelawadee UI',sans-serif}main{max-width:530px;margin:auto;padding:24px 24px 36px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #aab8af;padding-bottom:10px;font-weight:bold;color:#167965}header img{width:94px;height:36px;object-fit:contain}h1{font-size:clamp(26px,7vw,39px);line-height:1.2;margin:20px 0 14px;letter-spacing:-1px}h1 strong{color:#137763}svg{width:100%;display:block;border-radius:16px}svg text{font-family:Tahoma,sans-serif;fill:#18383b}section{background:#17373b;color:#fff;border-radius:12px;padding:14px 18px;margin-top:12px}section b{display:block;color:#94e6c3;font-size:23px}button{padding:10px 24px;border:1px solid #286f61;border-radius:8px;background:transparent;color:#184c43;font:bold 19px Tahoma;cursor:pointer}button[aria-pressed=true]{background:#196e5c;color:white}nav{display:flex;gap:10px;margin:12px 0}footer{font-size:14px;margin-top:13px}aside{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-weight:bold;margin-top:14px}aside img{width:23px;height:23px;vertical-align:middle;margin-right:5px}[hidden]{display:none!important}.film main{width:540px;max-width:none;padding:64px 52px 0 34px}.film h1{font-size:36px;min-height:87px}.film nav,.film footer{display:none}.film section{min-height:99px}.film section span{font-size:18px}
+</style><main><header><span>ห้องทดลองวงจร · EP01</span><img src="logo.png" alt="KOPE SOLUTION"></header>
+<h1 id="title">ตัวต้านทาน<br><strong>คุมกระแสอย่างไร?</strong></h1>
+<svg viewBox="0 0 440 413" role="img" aria-label="ตัวต้านทานสี่แถบสี และวงจรไฟตรงห้าโวลต์พร้อมแอมมิเตอร์">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d7ded1" stroke-width=".65"/></pattern><linearGradient id="body" x2="0" y2="1"><stop stop-color="#855d33"/><stop offset=".23" stop-color="#e3c799"/><stop offset=".48" stop-color="#fff1c8"/><stop offset=".72" stop-color="#d7ad72"/><stop offset="1" stop-color="#835936"/></linearGradient><linearGradient id="lead" x2="0" y2="1"><stop stop-color="#555e60"/><stop offset=".48" stop-color="#e8ebdf"/><stop offset="1" stop-color="#677473"/></linearGradient></defs>
+<rect width="440" height="413" rx="16" fill="#fffdf3"/><rect width="440" height="413" fill="url(#grid)"/>
+<text x="19" y="28" font-size="14">ตัวต้านทานแบบแกน · 4 แถบสี</text>
+<rect x="49" y="68" width="340" height="8" rx="4" fill="url(#lead)"/><path d="M117 49 Q125 40 142 46 Q154 51 166 50 H273 Q285 51 298 46 Q316 40 323 51 Q330 72 323 92 Q316 103 298 96 Q285 91 273 92 H166 Q153 91 142 96 Q123 103 117 92 Q110 73 117 49Z" fill="url(#body)" stroke="#906a42"/>
+<path id="stripe" d="M141 47V96" stroke="#704020" stroke-width="10"/><path d="M165 50V92" stroke="#252727" stroke-width="10"/><path d="M190 50V92" stroke="#bf352c" stroke-width="10"/><path d="M295 48V95" stroke="#b8943a" stroke-width="9"/>
+<text x="220" y="128" text-anchor="middle" id="ohms" font-weight="bold" font-size="23">1 kΩ</text><path d="M18 147H422" stroke="#c2cfc2"/>
+<text x="19" y="172" font-size="14">วงจรอุดมคติ · แรงดันคงที่</text>
+<g fill="none" stroke="#277964" stroke-width="4" stroke-linejoin="round"><path d="M83 276V213H181 M259 213H351V322H283 M159 322H83V296"/><rect x="181" y="200" width="78" height="26" rx="2" fill="#ebcf97"/><path d="M61 277H105 M70 296H96" stroke="#263c40"/></g>
+<text x="44" y="265">+</text><text x="35" y="312">5 V</text><text x="221" y="247" text-anchor="middle" font-size="14">R</text>
+<rect x="159" y="275" width="124" height="78" rx="10" fill="#f2efe1" stroke="#5c746b" stroke-width="2"/>
+<path d="M176 308Q220 268 266 308" fill="none" stroke="#848f80" stroke-width="2"/><path d="M180 305l4 2 M221 289v5 M262 305l-4 2" stroke="#465e54" stroke-width="2"/><text x="214" y="287" font-size="11">2.5</text><text x="173" y="321" font-size="10">0</text><text x="257" y="321" font-size="10">5</text><path id="needle" stroke="#c35337" stroke-width="3"/><circle cx="221" cy="322" r="4" fill="#25483f"/>
+<text id="meter" x="221" y="344" text-anchor="middle" font-size="18" font-weight="bold"></text>
+<text x="220" y="386" text-anchor="middle" font-size="18" id="eq"></text></svg>
+<nav aria-label="เลือกตัวต้านทาน"><button data-r="1000">1 kΩ</button><button data-r="2000">2 kΩ</button></nav><section aria-live="polite"><b id="caption"></b><span id="detail"></span></section><aside hidden id="social"></aside><footer><p><a id="viewer" target="_blank" rel="noopener">เปิดวงจรนี้ใน BetterSPICE ↗</a> · <a id="download" download>ดาวน์โหลดวงจร .bsc</a></p>แบบจำลองใช้ค่าความต้านทานพิกัดและมิเตอร์อุดมคติ แถบสีทองของชิ้นจริงหมายถึงค่าคลาดเคลื่อน ±5%<details id="live"><summary>ทดลองกับ BetterSPICE ในหน้านี้</summary><iframe id="sim" title="BetterSPICE วงจรตัวต้านทาน 5 โวลต์" style="width:100%;height:480px;border:0;margin-top:10px" loading="lazy"></iframe></details></footer></main>
+<script src="circuits.js"></script><script>
+const el=id=>document.getElementById(id);
+function resistorDemo(ohms){return {currentmA:5000/ohms,firstBand:ohms===1000?'#704020':'#bf352c'};}
+function setResistance(ohms,shown=true){
+ const {currentmA,firstBand}=resistorDemo(ohms);
+ el('ohms').textContent=ohms/1000+' kΩ';el('stripe').setAttribute('stroke',firstBand);
+ const v=currentmA;
+ const angle=(-67+134*v/5)*Math.PI/180;
+ el('needle').setAttribute('d',shown?'M221 322 l'+(44*Math.sin(angle))+' '+(-32*Math.cos(angle)):'');
+ el('meter').textContent=shown?Number(v.toFixed(1))+' mA':'? mA';
+ el('eq').textContent=shown?'5 V ÷ '+ohms/1000+' kΩ = '+currentmA+' mA':'5 V ÷ 2 kΩ = ?';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===ohms));
+}
+function caption(a,b){el('caption').textContent=a;el('detail').textContent=b}
+function syncViewer(r){if(el('live').open)el('sim').src=circuitLinks[r].replace('/view/#','/view/?embed#')}
+el('live').ontoggle=()=>{if(el('live').open)syncViewer(+document.querySelector('button[aria-pressed=true]').dataset.r)};
+function choose(r){syncViewer(r);el("viewer").href=circuitLinks[r];el("download").href="resistor-"+r+".bsc";setResistance(r);caption('กระแส '+5000/r+' มิลลิแอมป์',r===1000?'ลองเปลี่ยนเป็น 2 kΩ แล้วดูเข็มมิเตอร์':'ความต้านทานเพิ่มสองเท่า กระแสเหลือครึ่งเดียว');}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>choose(+b.dataset.r));choose(1000);
+for(const [name,account] of Object.entries({youtube:'@KOPESOLUTION',tiktok:'@kope.solution',facebook:'KOPE SOLUTION',instagram:'@kope_solution'})){let item=document.createElement('span'),icon=new Image();icon.src=name+'.svg';icon.alt=name;item.append(icon,account);el('social').append(item)}
+</script></html>
+
+
+
+
