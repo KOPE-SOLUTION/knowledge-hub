@@ -126,6 +126,7 @@ nav:
           - กราฟตำแหน่ง–เวลาบอกความเร็วอย่างไร: math/position-slope/index.md
       - ห้องทดลองวงจร:
           - EP01 ตัวต้านทาน: electronics/resistor/index.md
+          - EP02 LED: electronics/led/index.md
       - Embedded Systems:
           - ภาพรวม: knowledge/embedded/index.md
           - Arduino Uno Embedded Roadmap:

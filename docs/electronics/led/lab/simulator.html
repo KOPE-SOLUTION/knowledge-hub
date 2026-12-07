@@ -1,0 +1,41 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>หลอดเดิม ทำไมความสว่างถึงเปลี่ยน? · ห้องทดลองวงจร EP02</title><link rel="stylesheet" href="lab.css"></head>
+<body><main><header><span>ห้องทดลองวงจร · EP02</span><img src="logo.png" alt="KOPE SOLUTION"></header>
+<h1 id="title">หลอดเดิม <em>ทำไมแสงเปลี่ยน?</em></h1>
+<div class="bench">
+<svg viewBox="0 0 440 226" role="img" aria-labelledby="lampTitle"><title id="lampTitle">ภาพจำลอง LED สีแดงและกระแสในวงจร</title><defs>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#aec3ae" opacity=".18"/></pattern>
+<radialGradient id="light"><stop stop-color="#ff500e" stop-opacity=".98"/><stop offset=".26" stop-color="#ff3517" stop-opacity=".72"/><stop offset=".59" stop-color="#ff3118" stop-opacity=".23"/><stop offset="1" stop-color="#ff3022" stop-opacity="0"/></radialGradient>
+<linearGradient id="lens"><stop stop-color="#57222a"/><stop offset=".23" stop-color="#cd443c"/><stop offset=".49" stop-color="#ef6a49"/><stop offset=".82" stop-color="#b32725"/><stop offset="1" stop-color="#66272b"/></linearGradient>
+<linearGradient id="wire"><stop stop-color="#9eabb2"/><stop offset=".35" stop-color="#edf1e8"/><stop offset="1" stop-color="#727a78"/></linearGradient>
+</defs>
+<rect width="440" height="226" fill="#142729"/><rect width="440" height="226" fill="url(#dots)"/>
+<text x="18" y="26" class="micro light">LED สีแดง</text><g transform="rotate(-12 116 145)">
+<g id="halo"><ellipse cx="113" cy="98" rx="110" ry="100" fill="url(#light)"/></g>
+<path d="M98 136v68m32-68v51" stroke="#81908c" stroke-width="5"/><path d="M98 136v68m32-68v51" stroke="#e4e8dc" stroke-width="2"/>
+<path d="M80 136V98a34 34 0 0 1 68 0v38Z" fill="url(#lens)" stroke="#ff9177" stroke-width="1.7"/>
+<path d="M98 136v-26l13-8h9l9 8v26" fill="none" stroke="#682924" stroke-width="5"/><path d="m103 108 9-7 13 7Z" fill="#e2a79c"/>
+<g id="core"><circle cx="114" cy="101" r="30" fill="url(#light)"/><ellipse cx="114" cy="101" rx="9" ry="6" fill="#fff3a4"/></g>
+<path d="M88 108V97q0-15 11-23" fill="none" stroke="#ffe3cb" opacity=".7" stroke-width="4" stroke-linecap="round"/>
+<rect x="76" y="133" width="76" height="12" rx="4" fill="url(#lens)" stroke="#ff9b79"/></g>
+<path d="M211 48v132" stroke="#49605b"/>
+<text x="234" y="77" class="light" font-size="17">กระแสผ่านหลอด</text>
+<text id="meter" x="232" y="127" class="numeric light">9.61</text><text x="234" y="155" class="light" font-size="20">มิลลิแอมป์</text>
+<text x="18" y="211" class="micro" fill="#b8c9bd">ความสว่างจำลอง</text>
+</svg></div>
+<div class="actions"><span>ตัวต้านทานอนุกรม</span><div role="group" aria-label="เลือกค่าตัวต้านทาน"><button data-r="330" aria-pressed="true">330 Ω</button><button data-r="1000" aria-pressed="false">1 kΩ</button></div></div>
+<div id="board">
+<svg viewBox="0 0 440 166" role="img" aria-label="วงจร LED สีแดง ต่ออนุกรมกับตัวต้านทานและแหล่งจ่ายห้าโวลต์">
+<defs><pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#cdd9cb" stroke-width=".65"/></pattern></defs>
+<rect width="440" height="166" fill="#faf9ee"/><rect width="440" height="166" fill="url(#grid)"/>
+<g fill="none" stroke="#257964" stroke-width="3.2" stroke-linejoin="round"><path d="M72 91V44H164 M242 44H337V75 M337 99V133H72V104"/><path d="M57 91h30m-24 13h18" stroke="#244542"/>
+<rect x="164" y="33" width="78" height="22" rx="2" fill="#eace9e"/>
+<path d="m325 75 12 20 12-20Z" fill="#d75b47" stroke="#88392e"/><path d="M324 98h26" stroke="#88392e"/>
+<path d="m350 78 15-12m-6 0h6v6m-10 14 15-12m-6 0h6v6" stroke="#c65e45" stroke-width="2"/></g>
+<g fill="#23453d" text-anchor="middle" font-size="17"><text x="201" y="24" id="rlabel"></text><text x="37" y="101">5 V</text><text x="55" y="83">+</text><text x="298" y="92">LED</text></g></svg>
+</div>
+<section aria-live="polite"><b id="caption"></b><span id="detail"></span></section>
+<aside id="social" hidden></aside>
+<footer><details id="results"><summary>ดูผลจาก BetterSPICE</summary><figure><img id="proof" alt="ภาพวงจรและค่ากระแสที่อ่านได้ใน BetterSPICE"><figcaption id="proofCaption"></figcaption></figure>
+<p><a id="viewer" target="_blank" rel="noopener">เปิดวงจรนี้ใน BetterSPICE ↗</a> · <a id="download" download>ดาวน์โหลดวงจร .bsc</a></p></details>
+<details id="live"><summary>ลองปรับค่าเองใน BetterSPICE</summary><iframe id="sim" title="วงจร LED ใน BetterSPICE" style="width:100%;height:480px;border:0;margin-top:10px"></iframe></details><p>ภาพแสงใช้กระแสจำลองของ LED สีแดงดวงเดียวกันเป็นตัวเปรียบเทียบ ความสว่างจริงขึ้นอยู่กับรุ่นของหลอดด้วยครับ</p></footer>
+</main><script src="circuits.js"></script><script src="measurements.js"></script><script src="lab.js"></script></body></html>
