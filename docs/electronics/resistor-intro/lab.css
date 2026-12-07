@@ -1,0 +1,55 @@
+#water-lab {
+  max-width: 32rem;
+  background: #fffdf4;
+  color: #18383b;
+  border: 1px solid #b5c9bd;
+  border-radius: .8rem;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+#water-lab .water-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .75rem;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: .8rem .9rem 0;
+}
+#water-lab .water-heading span {
+  color: #315b59;
+  font-size: .75rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+#water-lab .water-conditions {
+  margin: .25rem .9rem .45rem;
+  font-size: .74rem;
+  color: #395954;
+}
+#water-lab svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-image: radial-gradient(#ccdacb .8px, transparent .8px);
+  background-size: 14px 14px;
+}
+#water-lab .water-jets { visibility: hidden; }
+#water-lab.is-running .water-jets { visibility: visible; }
+#water-lab .water-controls {
+  padding: .85rem .9rem;
+  background: #eef4eb;
+  border-top: 1px solid #cfddd2;
+}
+#water-lab button {
+  min-height: 44px;
+  padding: .45rem 1rem;
+  border-radius: .4rem;
+  background: #11634f;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+#water-lab button:focus-visible { outline: 3px solid #a76610; outline-offset: 3px; }
+#water-lab button[aria-disabled="true"] { background: #42665a; cursor: default; }
+#water-result { margin: .55rem 0 0; }

@@ -125,6 +125,8 @@ nav:
           - รถวิ่งสามช่วงใน 7 วินาที: math/three-stage-motion/index.md
           - กราฟตำแหน่ง–เวลาบอกความเร็วอย่างไร: math/position-slope/index.md
       - ห้องทดลองวงจร:
+          - ภาพรวม: electronics/index.md
+          - EP01.1 รู้จักตัวต้านทาน: electronics/resistor-intro/index.md
           - EP01 ตัวต้านทาน: electronics/resistor/index.md
           - EP02 LED: electronics/led/index.md
       - Embedded Systems:
