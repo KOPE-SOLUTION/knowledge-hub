@@ -17,7 +17,7 @@
 <path d="M176 308Q220 268 266 308" fill="none" stroke="#848f80" stroke-width="2"/><path d="M180 305l4 2 M221 289v5 M262 305l-4 2" stroke="#465e54" stroke-width="2"/><text x="214" y="287" font-size="11">2.5</text><text x="173" y="321" font-size="10">0</text><text x="257" y="321" font-size="10">5</text><path id="needle" stroke="#c35337" stroke-width="3"/><circle cx="221" cy="322" r="4" fill="#25483f"/>
 <text id="meter" x="221" y="344" text-anchor="middle" font-size="18" font-weight="bold"></text>
 <text x="220" y="386" text-anchor="middle" font-size="18" id="eq"></text></svg>
-<nav aria-label="เลือกตัวต้านทาน"><button data-r="1000">1 kΩ</button><button data-r="2000">2 kΩ</button></nav><section aria-live="polite"><b id="caption"></b><span id="detail"></span></section><aside hidden id="social"></aside><footer><p><a id="viewer" target="_blank" rel="noopener">เปิดวงจรนี้ใน BetterSPICE ↗</a> · <a id="download" download>ดาวน์โหลดวงจร .bsc</a></p>แบบจำลองใช้ค่าความต้านทานพิกัดและมิเตอร์อุดมคติ แถบสีทองของชิ้นจริงหมายถึงค่าคลาดเคลื่อน ±5%<details id="live"><summary>ทดลองกับ BetterSPICE ในหน้านี้</summary><iframe id="sim" title="BetterSPICE วงจรตัวต้านทาน 5 โวลต์" style="width:100%;height:480px;border:0;margin-top:10px" loading="lazy"></iframe></details></footer></main>
+<nav aria-label="เลือกตัวต้านทาน"><button disabled data-r="1000">1 kΩ</button><button disabled data-r="2000">2 kΩ</button></nav><section aria-live="polite"><b id="caption"></b><span id="detail"></span></section><aside hidden id="social"></aside><footer><p><a id="viewer" target="_blank" rel="noopener">เปิดวงจรนี้ใน BetterSPICE ↗</a> · <a id="download" download>ดาวน์โหลดวงจร .bsc</a></p>แบบจำลองใช้ค่าความต้านทานพิกัดและมิเตอร์อุดมคติ แถบสีทองของชิ้นจริงหมายถึงค่าคลาดเคลื่อน ±5%<details id="live"><summary>ทดลองกับ BetterSPICE ในหน้านี้</summary><iframe id="sim" title="BetterSPICE วงจรตัวต้านทาน 5 โวลต์" style="width:100%;height:480px;border:0;margin-top:10px" loading="lazy"></iframe></details></footer></main>
 <script src="circuits.js"></script><script>
 const el=id=>document.getElementById(id);
 function resistorDemo(ohms){return {currentmA:5000/ohms,firstBand:ohms===1000?'#704020':'#bf352c'};}
@@ -35,7 +35,11 @@ function caption(a,b){el('caption').textContent=a;el('detail').textContent=b}
 function syncViewer(r){if(el('live').open)el('sim').src=circuitLinks[r].replace('/view/#','/view/?embed#')}
 el('live').ontoggle=()=>{if(el('live').open)syncViewer(+document.querySelector('button[aria-pressed=true]').dataset.r)};
 function choose(r){syncViewer(r);el("viewer").href=circuitLinks[r];el("download").href="resistor-"+r+".bsc";setResistance(r);caption('กระแส '+5000/r+' มิลลิแอมป์',r===1000?'ลองเปลี่ยนเป็น 2 kΩ แล้วดูเข็มมิเตอร์':'ความต้านทานเพิ่มสองเท่า กระแสเหลือครึ่งเดียว');}
-document.querySelectorAll('button').forEach(b=>b.onclick=()=>choose(+b.dataset.r));choose(1000);
+document.querySelectorAll('button[data-r]').forEach(button => {
+  button.onclick = () => choose(Number(button.dataset.r));
+  button.disabled = false;
+});
+choose(1000);
 for(const [name,account] of Object.entries({youtube:'@KOPESOLUTION',tiktok:'@kope.solution',facebook:'KOPE SOLUTION',instagram:'@kope_solution'})){let item=document.createElement('span'),icon=new Image();icon.src=name+'.svg';icon.alt=name;item.append(icon,account);el('social').append(item)}
 </script></html>
 
