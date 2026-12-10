@@ -131,6 +131,7 @@ nav:
           - EP01 ตัวต้านทาน: electronics/resistor/index.md
           - EP02 LED: electronics/led/index.md
           - EP03 แรงดันตกคร่อม: electronics/voltage-drop/index.md
+          - EP04 วงจรแบ่งแรงดัน: electronics/voltage-divider/index.md
       - Embedded Systems:
           - ภาพรวม: knowledge/embedded/index.md
           - Arduino Uno Embedded Roadmap:

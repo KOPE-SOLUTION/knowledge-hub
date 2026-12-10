@@ -31,3 +31,5 @@ hide:
 [เปิดห้องทดลองเต็มหน้า](lab/simulator.html)
 
 [กลับไปทดลอง EP02](../led/index.md)
+
+[ทดลองต่อใน EP04 · วงจรแบ่งแรงดัน](../voltage-divider/index.md)
