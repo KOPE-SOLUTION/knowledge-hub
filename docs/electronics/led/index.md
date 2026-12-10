@@ -32,3 +32,5 @@ hide:
 [เปิดห้องทดลองเต็มหน้า](lab/simulator.html)
 
 [ย้อนดู EP01 · ตัวต้านทานคุมกระแสอย่างไร?](../resistor/index.md)
+
+[ทดลองต่อใน EP03 · แรงดันตกคร่อม LED และตัวต้านทาน](../voltage-drop/index.md)
