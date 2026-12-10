@@ -1,0 +1,18 @@
+#secant10 .ep10-coords, #secant10 .ep10-equation {display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1rem; margin:.5rem 0}
+#secant10 .ep10-coords span {white-space:nowrap}
+#secant10 b {color:var(--md-primary-fg-color); margin-right:.15rem}
+#secant10 #ep10-read {display:block; font-weight:700; margin-bottom:1rem}
+#secant10 .ep10-frac {display:inline-grid; text-align:center}
+#secant10 .ep10-frac span:first-child {border-bottom:1px solid currentColor}
+#secant10 button {padding:.4rem .7rem; border:1px solid currentColor; border-radius:.3rem; cursor:pointer; color:var(--md-typeset-a-color)}
+#secant10 .ep10-plots {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.4rem}
+#secant10 figure {margin:.4rem 0; min-width:0}
+#secant10 figcaption {font-size:.77rem; font-weight:600; font-style:normal; margin:.3rem 0}
+#secant10 figure svg {width:100%;height:auto;display:block}
+#secant10 figure text {font-size:14px; fill:currentColor}
+#secant10 .axes {fill:none;stroke:currentColor}
+#secant10 .curve {fill:none;stroke:#218a80;stroke-width:3}
+#secant10 .area {fill:#218a8066;stroke:#218a80}
+#secant10 .height {fill:none;stroke:#a966a6;stroke-width:2;stroke-dasharray:4 3}
+#ep10-deep-dot {fill:#a966a6}
+#ep10-deep-time {display:block;width:100%;height:44px}
