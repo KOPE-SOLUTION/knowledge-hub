@@ -124,6 +124,7 @@ nav:
           - รถเร่งกับรถช้าลง: math/slowing-car/index.md
           - รถวิ่งสามช่วงใน 7 วินาที: math/three-stage-motion/index.md
           - กราฟตำแหน่ง–เวลาบอกความเร็วอย่างไร: math/position-slope/index.md
+          - จากเส้นเชื่อมสู่เส้นสัมผัส: math/secant-tangent/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md
           - EP01.1 รู้จักตัวต้านทาน: electronics/resistor-intro/index.md

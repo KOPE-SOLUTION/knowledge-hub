@@ -55,3 +55,5 @@ hide:
 <script src="lab.js" defer></script>
 
 [ย้อนดู EP08 · รถวิ่งสามช่วง ใน 7 วินาทีไปได้กี่เมตร?](../three-stage-motion/index.md)
+
+[ต่อไป EP10 · จากเส้นเชื่อมสู่เส้นสัมผัส](../secant-tangent/index.md)

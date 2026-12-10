@@ -23,6 +23,7 @@ og_type: website
       <a class="youtube-action" href="../math/slowing-car/">EP07 รถเร่งกับรถช้าลง ระยะทางจะเท่ากันไหม?</a>
       <a class="youtube-action" href="../math/three-stage-motion/">EP08 รถวิ่งสามช่วง ใน 7 วินาทีไปได้กี่เมตร?</a>
       <a class="youtube-action" href="../math/position-slope/">EP09 เลื่อนจุด A และ B แล้วทายความเร็วเฉลี่ย</a>
+      <a class="youtube-action" href="../math/secant-tangent/">EP10 เลื่อน B เข้าหา A แล้วดูเส้นสัมผัส</a>
     </div>
     <dl class="youtube-hero__facts">
       <div><dt>รูปแบบ</dt><dd>Series + Project</dd></div>
