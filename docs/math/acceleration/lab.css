@@ -1,0 +1,13 @@
+#accel11 svg {width:100%;height:auto;display:block;max-width:34rem;margin:auto}
+#accel11 text {font-size:12px;fill:currentColor}
+#accel11 .heading,#accel11 .read {font-size:13px;font-weight:650}
+#accel11 .road {stroke:#999;stroke-width:2;stroke-dasharray:8 5}
+#accel11 .car {fill:#258b80}
+#accel11 .wheel {fill:currentColor}
+#accel11 .axis {stroke:currentColor;fill:none;stroke-width:1.5}
+#accel11 .line {stroke:#258b80;stroke-width:3}
+#accel11 .triangle {fill:#258b8040;stroke:#258b80;stroke-width:2}
+#accel11 .dot {fill:#bf6caa;stroke:white;stroke-width:2}
+#accel11 input {display:block;width:100%;min-height:44px;touch-action:pan-y}
+#accel11 button {min-height:44px;padding:.45rem .8rem}
+#accel11 .equation11 {font-size:1.15rem;font-weight:700}
