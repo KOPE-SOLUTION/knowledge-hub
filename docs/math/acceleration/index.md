@@ -9,7 +9,7 @@ hide:
 
 ต่อจาก [กราฟตำแหน่ง–เวลาบอกความเร็วอย่างไร?](../secant-tangent/index.md) คราวนี้ดูความเร็วที่เพิ่มขึ้นตามเวลากันครับ รถออกตัวจากหยุดนิ่งและเร่งสม่ำเสมอ เลื่อนเวลาแล้วสังเกตรถกับจุดบนกราฟ
 
-<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="lab.css?v=2">
 <div id="accel11">
   <svg viewBox="0 0 360 310" role="img" aria-label="รถเคลื่อนที่จากหยุดนิ่งตามกราฟความเร็ว–เวลา">
     <text x="14" y="22" class="heading">รถบนทาง · ตำแหน่ง x = t² เมตร</text>
