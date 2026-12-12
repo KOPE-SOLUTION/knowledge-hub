@@ -11,3 +11,5 @@
 #accel11 input {display:block;width:100%;min-height:44px;touch-action:pan-y}
 #accel11 button {min-height:44px;padding:.45rem .8rem}
 #accel11 .equation11 {font-size:1.15rem;font-weight:700}
+
+#accel11 .triangle[hidden] { display: none; }
