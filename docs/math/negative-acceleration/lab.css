@@ -1,0 +1,17 @@
+#accel12 svg {width:100%;height:auto;display:block;max-width:34rem;margin:auto}
+#accel12 text {font-size:12px;fill:currentColor}
+#accel12 .heading,#accel12 .read {font-size:13px;font-weight:650}
+#accel12 .road {stroke:#999;stroke-width:2;stroke-dasharray:8 5}
+#accel12 .car {fill:#258b80}
+#accel12 .wheel {fill:currentColor}
+#accel12 .axis {stroke:currentColor;fill:none;stroke-width:1.5}
+#accel12 .line {stroke:#258b80;stroke-width:3}
+#accel12 .triangle {fill:#258b8040;stroke:#258b80;stroke-width:2}
+#accel12 .dot {fill:#bf6caa;stroke:white;stroke-width:2}
+#accel12 input {display:block;width:100%;min-height:44px;touch-action:pan-y}
+#accel12 button {min-height:44px;padding:.45rem .8rem}
+#accel12 .equation12 {font-size:1.15rem;font-weight:700}
+
+#accel12 .triangle[hidden] { display: none; }
+
+.fraction{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;margin:0 .4em}.fraction span:first-child{border-bottom:1px solid;padding:0 .3em}

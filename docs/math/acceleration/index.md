@@ -38,3 +38,5 @@ hide:
   <p><a href="../secant-tangent/">ย้อนดูบท EP10 เรื่องความเร็ว ณ จุดหนึ่ง</a></p>
 </div>
 <script src="lab.js"></script>
+
+ต่อไป: [EP12 ความเร่งติดลบ รถถอยหลังหรือเปล่า?](../negative-acceleration/index.md)

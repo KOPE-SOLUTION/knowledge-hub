@@ -126,6 +126,7 @@ nav:
           - กราฟตำแหน่ง–เวลาบอกความเร็วอย่างไร: math/position-slope/index.md
           - จากเส้นเชื่อมสู่เส้นสัมผัส: math/secant-tangent/index.md
           - ความเร็วที่เพิ่มขึ้นบอกความเร่ง: math/acceleration/index.md
+          - ความเร่งติดลบ รถถอยหลังหรือเปล่า: math/negative-acceleration/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md
           - EP01.1 รู้จักตัวต้านทาน: electronics/resistor-intro/index.md
