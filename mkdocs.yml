@@ -87,6 +87,7 @@ extra_css:
 
 extra_javascript:
   - assets/javascripts/site.js
+  - math/curved-velocity-area/lab.js
 
 extra:
   meta_keywords: KOPE SOLUTION, Embedded Systems, Industrial IoT, AIoT, IIoT, ESP32, STM32, Arduino, Sensors, MQTT, Modbus, Computer Vision, ภาษาไทย
@@ -238,5 +239,6 @@ nav:
       - คู่มือจัดการเนื้อหา: contributing/index.md
       - Templates: templates/index.md
       - License และสิทธิ์การใช้งาน: license/index.md
+
 
 
