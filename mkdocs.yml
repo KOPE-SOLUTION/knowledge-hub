@@ -127,6 +127,7 @@ nav:
           - จากเส้นเชื่อมสู่เส้นสัมผัส: math/secant-tangent/index.md
           - ความเร็วที่เพิ่มขึ้นบอกความเร่ง: math/acceleration/index.md
           - ความเร่งติดลบ รถถอยหลังหรือเปล่า: math/negative-acceleration/index.md
+          - ระยะทางใต้กราฟโค้ง: math/curved-velocity-area/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md
           - EP01.1 รู้จักตัวต้านทาน: electronics/resistor-intro/index.md
@@ -237,4 +238,5 @@ nav:
       - คู่มือจัดการเนื้อหา: contributing/index.md
       - Templates: templates/index.md
       - License และสิทธิ์การใช้งาน: license/index.md
+
 

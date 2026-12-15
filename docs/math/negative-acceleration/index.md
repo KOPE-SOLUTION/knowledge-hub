@@ -38,3 +38,5 @@ hide:
   <p><a href="../acceleration/">ย้อนดู EP11 ความเร่ง</a></p>
 </div>
 <script src="lab.js"></script>
+
+ต่อไป [EP13 ทดลองประมาณพื้นที่ใต้กราฟโค้ง](../curved-velocity-area/index.md)
