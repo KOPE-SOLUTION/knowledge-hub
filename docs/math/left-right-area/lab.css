@@ -1,0 +1,45 @@
+#area14 {
+  scroll-margin-top: 5rem;
+  max-width: 32rem;
+  margin: 1em auto;
+  background: #f9f7ee;
+  color: #17343c;
+  border: 1px solid #ccdcd6;
+  border-radius: 18px;
+  padding: clamp(8px,2.5vw,18px);
+  font-size: 16px;
+  line-height: 1.5;
+  color-scheme: light;
+}
+#area14 .pick14 {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#area14 button, #area14 select {
+  min-height:46px;border-radius:12px;font:inherit;font-weight:700;
+  background:white;color:#17343c;border:1px solid #829e9c;cursor:pointer;
+}
+#area14 button[aria-pressed="true"] {background:#155995;color:white;border-color:transparent}
+#area14 button[data-edge="right"][aria-pressed="true"] {background:#a54109}
+#area14 :focus-visible {outline:3px solid #007561;outline-offset:2px}
+#area14 svg {width:100%;height:auto;display:block;margin:10px auto;background:#fffefa;border-radius:12px;font-size:13px;fill:#17343c;font-weight:600}
+#area14 .read14 {background:#d9f1e7;padding:10px 12px;border-radius:12px;font-size:15px}
+#area14 .read14 strong {display:block;font-size:clamp(17px,5.3vw,21px);color:#005d4c}
+#area14[data-side="left"] .read14 {background:#dceeff}
+#area14[data-side="left"] strong,#area14 .sums14 div:first-child {color:#124f88}
+#area14[data-side="right"] .read14 {background:#ffe6ca}
+#area14[data-side="right"] strong,#area14 .sums14 div:last-child {color:#983905}
+#area14 .adjust14 {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:12px 0 4px;font-size:15px}
+#area14 select {padding:0 10px;appearance:auto;min-width:66px}
+#area14 .sums14 {display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;text-align:center;color:#00604f;font-size:clamp(13px,3.8vw,17px);font-weight:bold;margin-top:14px}
+#area14 .sums14 b {display:block;font-size:clamp(15px,4.55vw,23px);font-variant-numeric:tabular-nums}
+#area14 .unit14 {text-align:center;font-size:14px}
+#area14 details {margin:12px 0 0;color:#17343c;background:white;font-size:15px;border-color:#237968}
+#area14 summary {background:#e1f1ed;cursor:pointer}
+#area14 summary::before {background-color:#237968}
+#area14 #calc14 {overflow-wrap:anywhere}
+@media (prefers-reduced-motion:no-preference){
+  #dots14 circle {animation:edge14 .3s ease-out}
+  @keyframes edge14 {from {r:7px} to {r:4px}}
+}
+/* Keep the theme's floating back-to-top link clear of the lab controls. */
+@media (max-width: 760px) {
+  body:has(#area14) .md-top {display:none}
+}
