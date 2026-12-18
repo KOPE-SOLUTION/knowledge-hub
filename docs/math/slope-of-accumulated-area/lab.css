@@ -1,0 +1,37 @@
+#motion17 {
+  max-width:30rem;margin:1em auto;padding:clamp(8px,2.4vw,14px);border:1px solid #cedbd5;
+  background:#f8f6ed;color:#153641;color-scheme:light;border-radius:18px;
+  font-size:clamp(14px,4vw,17px);font-variant-numeric:tabular-nums;line-height:1.4;text-align:center;
+}
+#motion17 [hidden]{display:none!important}
+#motion17 .heading,#motion17 .row,#motion17 .calc{display:flex;gap:6px;align-items:center;justify-content:space-between;font-weight:700}
+#motion17 .heading{padding:2px 6px}
+#motion17 .blue{color:#124f88}
+#motion17 .orange{color:#933700}
+#motion17 #clock17{background:#006854;color:white;padding:3px 12px;border-radius:8px}
+#motion17 svg{display:block;width:100%;height:auto;font-size:15px;fill:#163b47;font-weight:600}
+#motion17 .trace{stroke-width:3;stroke-linejoin:round;stroke-linecap:round;fill:none}
+#motion17 .chart{padding:4px;border:1px solid #d2e2db;background:#fffefa;border-radius:13px;margin:5px 0}
+#motion17 .area{font-size:1.09em;font-weight:700;color:#14517d;background:#e6f1fa;border-radius:8px;padding:3px 0}
+#motion17 button{cursor:pointer;background:white;color:#005e50;border:1px solid #92b9af;border-radius:10px;min-height:44px;font:inherit;font-weight:700;padding:3px 2px}
+#motion17 .row button{flex:1}
+#motion17 .row button[aria-pressed=true],#motion17 [data-sign]{background:#006751;color:white}
+#motion17 button:hover{box-shadow:inset 0 0 0 1px currentColor}
+#motion17 :focus-visible{outline:3px solid #2476ba;outline-offset:2px}
+#motion17 #quiz17 strong{display:block;margin:12px auto 8px}
+#motion17 .link{border:none;background:transparent;text-decoration:underline;text-underline-offset:4px;font-size:.95em}
+#motion17 #reply17{font-weight:700;margin:8px 0;color:#065747;text-wrap:balance}
+#motion17 #result17{background:#f1e9f8;color:#613479;border-radius:12px;padding:6px 3px;margin:6px 0}
+#motion17 .calc{justify-content:center;font-size:1.2em;min-height:3em;gap:12px;flex-wrap:wrap}
+#motion17 #frac17{display:grid;min-width:3.8em;font-size:.95em}
+#motion17 #dx17{color:#953900;border-bottom:2px solid #27404a}
+#motion17 #dt17{color:#00634e}
+#motion17 #time17{width:100%;display:block;margin:0;cursor:pointer;height:40px;appearance:auto;accent-color:#006852;touch-action:pan-y}
+#motion17 #timeLabel17{color:#9a3d00}
+#motion17 #note17{margin:8px auto 0;text-wrap:balance}
+@media(max-width:760px){body:has(#motion17) .md-top{display:none}}
+@media(max-width:360px){#motion17 .heading{padding:2px}#motion17 .row{gap:3px}}
+#motion17 #labelB17,#motion17 #labelA17{paint-order:stroke;stroke:#fffefa;stroke-width:3px}
+#motion17 #line17{stroke:#863590;stroke-width:3.2}
+#motion17 #vTitle17{font-size:.91em}
+@media(max-width:360px){#motion17 #vTitle17{font-size:.85em}}

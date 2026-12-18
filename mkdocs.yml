@@ -87,6 +87,7 @@ extra_css:
   - math/left-right-area/lab.css
   - math/area-and-slope/lab.css
   - math/distance-and-displacement/lab.css
+  - math/slope-of-accumulated-area/lab.css
 
 extra_javascript:
   - assets/javascripts/site.js
@@ -94,6 +95,7 @@ extra_javascript:
   - math/left-right-area/lab.js
   - math/area-and-slope/lab.js
   - math/distance-and-displacement/lab.js
+  - math/slope-of-accumulated-area/lab.js
   - math/pythagoras-345/lab.js
 
 extra:
@@ -139,6 +141,7 @@ nav:
           - นับขาดกับนับเกิน: math/left-right-area/index.md
           - พื้นที่กับความชัน: math/area-and-slope/index.md
           - ระยะทางกับการกระจัด: math/distance-and-displacement/index.md
+          - รถถอย ความชันเป็นบวกหรือลบ: math/slope-of-accumulated-area/index.md
           - ตอนแทรก พีทาโกรัส 3–4–5: math/pythagoras-345/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md
