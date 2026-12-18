@@ -1,0 +1,22 @@
+#heater19{max-width:540px;margin:1rem auto;padding:14px;background:#faf8ee;color:#123e42;border:1px solid #bbd3cd;border-radius:19px;font-size:16px;line-height:1.5}
+#heater19 [hidden]{display:none}
+#heater19 svg{display:block;width:100%;font:15px sans-serif;fill:currentColor;margin:12px 0}
+#heater19 .read19,#heater19 label{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#heater19 .read19{background:#103f43;color:white;padding:10px 12px;border-radius:12px}
+#heater19 .read19 strong{color:#95ffcf;font:bold 23px monospace}
+#heater19 .actions19{display:flex;gap:6px;flex-wrap:wrap}
+#heater19 button{flex:auto;padding:6px;min-height:44px;border-radius:10px;background:#09675b;color:white;font:inherit;cursor:pointer}
+#heater19 button:hover{background:#17444a}
+#heater19 #show19,#heater19 #reset19{background:#daebe6;color:#143e42}
+#heater19 #show19{margin-top:8px;width:100%}
+#heater19 #calc19{background:#ffe0b3;padding:8px;border-radius:8px;text-align:center;font-weight:bold;margin:10px 0}
+#heater19 input{display:block;width:100%;margin:0;height:40px;accent-color:#08695a;cursor:pointer}
+#heater19 button:focus-visible,#heater19 input:focus-visible{outline:3px solid #b45514;outline-offset:2px}
+#heater19 #reset19{width:100%;margin-top:7px}
+#heater19 #p2-19{accent-color:#b94708}
+#heater19 label[for="p1-19"],#heater19 #calc19 span:first-child{color:#00634e}
+#heater19 label[for="p2-19"],#heater19 #calc19 span:last-child{color:#a64008}
+#heater19 #calc19{background:white;border:1px solid #cee0da;font-variant-numeric:tabular-nums}
+#heater19 #swap19{background:#a64008}
+#heater19 #reply19:empty{display:none}
+#heater19 .read19 strong{min-width:8ch;text-align:right}
