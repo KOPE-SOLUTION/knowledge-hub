@@ -85,11 +85,13 @@ extra_css:
   - assets/stylesheets/extra.css
   - assets/stylesheets/services.css
   - math/left-right-area/lab.css
+  - math/area-and-slope/lab.css
 
 extra_javascript:
   - assets/javascripts/site.js
   - math/curved-velocity-area/lab.js
   - math/left-right-area/lab.js
+  - math/area-and-slope/lab.js
   - math/pythagoras-345/lab.js
 
 extra:
@@ -133,6 +135,7 @@ nav:
           - ความเร่งติดลบ รถถอยหลังหรือเปล่า: math/negative-acceleration/index.md
           - ระยะทางใต้กราฟโค้ง: math/curved-velocity-area/index.md
           - นับขาดกับนับเกิน: math/left-right-area/index.md
+          - พื้นที่กับความชัน: math/area-and-slope/index.md
           - ตอนแทรก พีทาโกรัส 3–4–5: math/pythagoras-345/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md
