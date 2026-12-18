@@ -1,0 +1,14 @@
+#heater18{max-width:540px;margin:1rem auto;padding:14px;background:#faf8ee;color:#123e42;border:1px solid #bbd3cd;border-radius:18px;font-size:16px;line-height:1.5}
+#heater18 [hidden]{display:none}
+#heater18 svg{display:block;width:100%;font:15px sans-serif;fill:currentColor;margin:12px 0}
+#heater18 .read18,#heater18 label{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#heater18 .read18{background:#103f43;color:white;padding:10px 12px;border-radius:12px}
+#heater18 .read18 strong{color:#95ffcf;font:bold 23px monospace}
+#heater18 .actions18{display:flex;gap:6px;flex-wrap:wrap}
+#heater18 button{flex:auto;padding:6px;min-height:44px;border-radius:10px;background:#09675b;color:white;font:inherit;cursor:pointer}
+#heater18 button:hover{background:#17444a}
+#heater18 #show18,#heater18 #reset18{background:#daebe6;color:#143e42}
+#heater18 #show18{margin-top:8px;width:100%}
+#heater18 #calc18{background:#ffe0b3;padding:8px;border-radius:8px;text-align:center;font-weight:bold;margin:10px 0}
+#heater18 input{display:block;width:100%;margin:0;height:40px;accent-color:#08695a;cursor:pointer}
+#heater18 button:focus-visible,#heater18 input:focus-visible{outline:3px solid #b45514;outline-offset:2px}
