@@ -1,0 +1,39 @@
+#motion16 {
+  max-width:31rem; margin:1em auto; padding:clamp(9px,2.5vw,16px);
+  background:#f8f6ed; color:#153641; color-scheme:light;
+  border:1px solid #d0ded7; border-radius:18px;
+  font-size:16px; line-height:1.45; font-variant-numeric:tabular-nums;
+}
+#motion16 [hidden] {display:none!important}
+#motion16 button {
+  min-height:44px; padding:5px 9px; border-radius:12px; background:#fffefa;
+  color:#144d51; border:1px solid #a3bdb5; font:inherit; font-weight:700; cursor:pointer;
+}
+#motion16 :focus-visible {outline:3px solid #086e60;outline-offset:2px}
+#motion16 .head16,#motion16 .controls16,#motion16 .jump16 {
+  display:flex;justify-content:space-between;align-items:center;gap:5px;font-weight:700;
+}
+#motion16 .head16 {padding:3px 7px}
+#motion16 #status16,#motion16 #v16 {color:#006550}
+#motion16[data-direction=back] :is(#status16,#v16) {color:#a03e08}
+#motion16 svg {display:block;width:100%;height:auto;fill:#153641;font-size:15px;font-weight:600}
+#motion16 .graph16 {background:#fffefa;border:1px solid #d4e0da;border-radius:14px;padding:4px}
+#motion16 .trace16 {stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#motion16 .controls16 {margin-top:10px;font-size:clamp(14px,3.8vw,16px)}
+#motion16 #play16 {background:#006953;border-color:#006953;color:white;min-width:6em}
+#motion16 #clock16 {font-size:1.35em;color:#006853}
+#motion16 #time16 {display:block;cursor:pointer;width:100%;height:40px;margin:0;accent-color:#00765e;appearance:auto;touch-action:pan-y}
+#motion16 .jump16 {font-size:clamp(13px,3.65vw,16px)}
+#motion16 .jump16 button {padding:3px;flex:1}
+#motion16 .jump16 button:nth-child(2) {flex:1.35}
+#motion16 #quiz16,#motion16 #answer16 {margin-top:13px;text-align:center}
+#motion16 .pair16 {display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+#motion16 .pair16 button {font-size:19px;color:#134d84;background:#e1effb;border-color:#a1c4e5}
+#motion16 button:hover {box-shadow:inset 0 0 0 1px currentColor}
+#motion16 .pair16 div {padding:6px 2px;font-size:15px;border-radius:12px;color:#00614e;background:#d6f4e8}
+#motion16 .pair16 div+div {color:#134d84;background:#dfedfc}
+#motion16 .pair16 b {display:block;font-size:clamp(19px,5.6vw,25px)}
+#motion16 .link16 {border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;color:#006657;font-size:15px}
+#motion16 #reply16 {text-wrap:balance;margin:8px 0 0;font-size:15px}
+@media(max-width:760px){body:has(#motion16) .md-top{display:none}}
+@media(max-width:360px){#motion16 button{padding:4px}#motion16 #play16{min-width:5em}}
