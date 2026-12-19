@@ -91,6 +91,7 @@ extra_css:
   - math/electricity-meter/lab.css
   - math/variable-power/lab.css
   - math/continuous-power/lab.css
+  - math/variable-force/lab.css
 
 extra_javascript:
   - assets/javascripts/site.js
@@ -102,6 +103,7 @@ extra_javascript:
   - math/electricity-meter/lab.js
   - math/variable-power/lab.js
   - math/continuous-power/lab.js
+  - math/variable-force/lab.js
   - math/pythagoras-345/lab.js
 
 extra:
@@ -151,6 +153,7 @@ nav:
           - มิเตอร์ไฟนับหน่วยอย่างไร: math/electricity-meter/index.md
           - กำลังไฟไม่คงที่ มิเตอร์คิดอย่างไร: math/variable-power/index.md
           - กำลังไฟเปลี่ยนตลอดเวลา มิเตอร์คิดอย่างไร: math/continuous-power/index.md
+          - ดึงกล่อง 4 เมตร ได้งานกี่จูล: math/variable-force/index.md
           - ตอนแทรก พีทาโกรัส 3–4–5: math/pythagoras-345/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md
