@@ -90,6 +90,7 @@ extra_css:
   - math/slope-of-accumulated-area/lab.css
   - math/electricity-meter/lab.css
   - math/variable-power/lab.css
+  - math/continuous-power/lab.css
 
 extra_javascript:
   - assets/javascripts/site.js
@@ -100,6 +101,7 @@ extra_javascript:
   - math/slope-of-accumulated-area/lab.js
   - math/electricity-meter/lab.js
   - math/variable-power/lab.js
+  - math/continuous-power/lab.js
   - math/pythagoras-345/lab.js
 
 extra:
@@ -148,6 +150,7 @@ nav:
           - รถถอย ความชันเป็นบวกหรือลบ: math/slope-of-accumulated-area/index.md
           - มิเตอร์ไฟนับหน่วยอย่างไร: math/electricity-meter/index.md
           - กำลังไฟไม่คงที่ มิเตอร์คิดอย่างไร: math/variable-power/index.md
+          - กำลังไฟเปลี่ยนตลอดเวลา มิเตอร์คิดอย่างไร: math/continuous-power/index.md
           - ตอนแทรก พีทาโกรัส 3–4–5: math/pythagoras-345/index.md
       - ห้องทดลองวงจร:
           - ภาพรวม: electronics/index.md

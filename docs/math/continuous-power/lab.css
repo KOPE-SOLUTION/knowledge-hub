@@ -1,0 +1,21 @@
+#heater20{max-width:540px;margin:1rem auto;padding:14px;background:#faf8ee;color:#123e42;border:1px solid #bbd3cd;border-radius:20px;font-size:16px;line-height:1.5}
+#heater20 [hidden]{display:none}
+#heater20 svg{display:block;width:100%;font:15px sans-serif;fill:currentColor;margin:12px 0}
+#heater20 .read20,#heater20 label{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#heater20 .read20{background:#103f43;color:white;padding:10px 12px;border-radius:12px}
+#heater20 .read20 strong{color:#95ffcf;font:bold 23px monospace}
+#heater20 .actions20{display:flex;gap:6px;flex-wrap:wrap}
+#heater20 button{flex:auto;padding:6px;min-height:44px;border-radius:10px;background:#09675b;color:white;font:inherit;cursor:pointer}
+#heater20 button:hover{background:#17444a}
+#heater20 #show20,#heater20 #reset20{background:#daebe6;color:#143e42}
+#heater20 #show20{margin-top:8px;width:100%}
+#heater20 #calc20{background:#ffe0b3;padding:8px;border-radius:8px;text-align:center;font-weight:bold;margin:10px 0}
+#heater20 input{display:block;width:100%;margin:0;height:40px;accent-color:#08695a;cursor:pointer}
+#heater20 button:focus-visible,#heater20 input:focus-visible{outline:3px solid #b45514;outline-offset:2px}
+#heater20 #reset20{width:100%;margin-top:7px}
+#heater20 .legend20{display:flex;flex-wrap:wrap;justify-content:space-between;color:#006351;font-size:15px;margin-bottom:12px}
+#heater20 .legend20 span:last-child{color:#983600}
+#heater20 button[aria-pressed=true]{background:#ffbb71;color:#123e42;font-weight:bold}
+#heater20 #step20{margin:10px 0;padding-bottom:10px;border-bottom:1px solid #bbd3cd}
+#heater20 #quiz20 strong{display:block;margin-bottom:8px}
+#heater20 [data-n]{min-width:36px}
